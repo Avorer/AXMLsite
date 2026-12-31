@@ -166,6 +166,17 @@
     det.hidden = false;
   }
 
+
+  /* демо-чат: тёмный вид следует теме сайта */
+  function syncDemo() {
+    var demo = $("demo"), root = document.documentElement, cur, dark;
+    if (!demo) return;
+    cur = root.getAttribute("data-theme");
+    if (cur) dark = cur === "dark";
+    else dark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    demo.className = dark ? "demo dark" : "demo";
+  }
+
   /* ---------- тема ---------- */
   function initTheme() {
     var btn = $("themeBtn"), root = document.documentElement;
@@ -177,10 +188,11 @@
       cur = dark ? "light" : "dark";
       root.setAttribute("data-theme", cur);
       store("axml-site-theme", cur);
+      syncDemo();
     };
   }
 
-  try { initTheme(); } catch (e) {}
+  try { initTheme(); syncDemo(); } catch (e) {}
   try { markRecommended(); fillHero(); } catch (e2) {}
   try { loadReleases(applyReleases); } catch (e3) {}
 }());

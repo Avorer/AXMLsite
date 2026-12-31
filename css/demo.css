@@ -1,0 +1,109 @@
+/* Демо переписки в шапке сайта: вёрстка и стили скопированы из самого мессенджера (phone-режим),
+   всё внутри .demo, чтобы не пересекаться со стилями сайта. Тёмный вид включается классом .dark на .demo. */
+.demo, .demo * { -webkit-box-sizing: border-box; box-sizing: border-box; }
+.demo { position: relative; pointer-events: none; height: 37rem; overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif; font-size: 15px; line-height: normal; text-align: left; background: #fff; color: #17212b; }
+.demo.dark { background: #17212b; color: #f5f5f5; }
+.demo button { margin: 0; font-family: inherit; font-size: 16px; -webkit-appearance: none; cursor: default; }
+.demo textarea { margin: 0; font-family: inherit; font-size: 16px; -webkit-appearance: none; border-radius: 23px; overflow: hidden; }
+.demo svg { display: block; margin: 0 auto; pointer-events: none; }
+.demo .chat-panel { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+.demo .chat-panel:before { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background-color: #3390ec; opacity: .24; -webkit-mask-image: url(../img/chat-doodle.svg); mask-image: url(../img/chat-doodle.svg); -webkit-mask-repeat: repeat; mask-repeat: repeat; -webkit-mask-size: 512px 512px; mask-size: 512px 512px; -webkit-mask-position: center top; mask-position: center top; }
+.demo.dark .chat-panel:before { opacity: .22; }
+.demo .icon-button { display: block; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #707579; }
+.demo .avatar { position: relative; float: left; width: 42px; height: 42px; line-height: 42px; margin-right: 11px; border-radius: 50%; text-align: center; color: #fff; font-weight: 600; font-size: 18px; background: #4a9be8; background: -webkit-linear-gradient(top, #6fbbf5, #3a8ee0); background: linear-gradient(to bottom, #6fbbf5, #3a8ee0); }
+.demo .chat-header { position: absolute; z-index: 2; top: 0; left: 0; right: 0; height: 56px; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; padding: 0 6px 0 14px; background: #fff; border-bottom: 1px solid #dadce0; }
+.demo .chat-header .avatar { -webkit-flex-shrink: 0; flex-shrink: 0; }
+.demo .chat-heading { -webkit-flex: 1 1 0%; flex: 1 1 0%; min-width: 0; }
+.demo .chat-title, .demo .chat-subtitle { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.demo .chat-title { font-size: 16px; font-weight: 600; }
+.demo .chat-subtitle { margin-top: 1px; color: #707579; font-size: 13px; }
+.demo .chat-header .icon-button { -webkit-flex-shrink: 0; flex-shrink: 0; -webkit-align-self: flex-start; align-self: flex-start; margin: 6px 0 0 auto; }
+.demo .message-area { position: absolute; top: 56px; bottom: 62px; left: 0; right: 0; padding: 8px 16px; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; }
+.demo .messages { max-width: 740px; margin: 0 auto; }
+.demo .messages:after { content: ""; display: table; clear: both; }
+.demo .message { position: relative; float: left; clear: both; min-width: 76px; max-width: 78%; margin: 3px 0; padding: 7px 11px 4px; border-radius: 16px 16px 16px 5px; background: #fff; -webkit-box-shadow: 0 1px 2px rgba(16, 35, 47, .18); box-shadow: 0 1px 2px rgba(16, 35, 47, .18); font-size: 16px; line-height: 1.35; word-wrap: break-word; word-break: break-word; }
+.demo .message.mine { float: right; border-radius: 16px 16px 5px 16px; background: #effdde; }
+.demo .message-time { margin: 1px -3px 0 12px; text-align: right; color: #8d969c; font-size: 11px; line-height: 14px; }
+.demo .message.mine .message-time { color: #4fae4e; }
+.demo .composer { position: absolute; bottom: 0; left: 0; right: 0; height: 62px; padding: 8px 64px 8px 12px; background: #fff; border-top: 1px solid #dadce0; }
+.demo .composer textarea { display: block; width: 100%; max-width: 740px; height: 45px; margin: 0 auto; padding: 11px 16px; border: 1px solid #dadce0; border-radius: 23px; resize: none; line-height: 21px; background: #fff; -webkit-overflow-scrolling: touch; }
+.demo .send-button { position: absolute; right: 10px; bottom: 8px; width: 45px; height: 45px; padding: 0; border: 0; border-radius: 50%; background: #3390ec; color: #fff; }
+.demo .receipt svg { display: inline-block; margin: 0 0 0 4px; vertical-align: -1px; }
+.demo .receipt.read { color: #2f9de0; }
+.demo .message.mine a { color: inherit; }
+.demo.dark .message.mine a { color: inherit; }
+.demo.dark .chat-header, .demo.dark .composer { background: #17212b; color: #f5f5f5; }
+.demo.dark .chat-header, .demo.dark .composer { border-color: #0e1621; }
+.demo.dark .composer textarea { color: #f5f5f5; background: #242f3d; border-color: #344454; }
+.demo.dark .chat-subtitle { color: #8b9aa8; }
+.demo.dark .message { background: #182533; color: #f5f5f5; }
+.demo.dark .message.mine { background: #2b5278; }
+.demo.dark .message-time, .demo.dark .message.mine .message-time { color: #8fa6bb; }
+.demo .avatar-wrap { position: relative; -webkit-flex-shrink: 0; flex-shrink: 0; width: 42px; height: 42px; margin-right: 11px; }
+.demo .chat-header .avatar-wrap .avatar { float: none; margin: 0; }
+.demo .presence-dot { position: absolute; right: -2px; bottom: -2px; width: 14px; height: 14px; border: 2px solid #fff; border-radius: 50%; background: #4dcd5e; line-height: 0; font-size: 0; -webkit-box-sizing: border-box; box-sizing: border-box; pointer-events: none; }
+.demo .presence-dot.offline { background: #aeb4b9; }
+.demo.dark .presence-dot { border-color: #17212b; background: #4dcd5e; }
+.demo.dark .presence-dot.offline { background: #5b6a78; }
+.demo .composer-field { position: relative; max-width: 740px; margin: 0 auto; }
+.demo .composer-field textarea { max-width: none; margin: 0; padding-right: 48px; }
+.demo .emoji-button { position: absolute; right: 2px; bottom: 0; width: 45px; height: 45px; }
+.demo .day-separator { clear: both; padding: 8px 0 5px; text-align: center; -webkit-user-select: none; -moz-user-select: none; user-select: none; }
+.demo .day-separator span { display: inline-block; padding: 4px 12px; border-radius: 13px; background: rgba(0, 0, 0, .28); color: #fff; font-size: 13px; font-weight: 600; line-height: 18px; }
+.demo .composer-field textarea { padding-left: 48px; }
+.demo .attach-button { position: absolute; z-index: 2; left: 2px; bottom: 0; width: 45px; height: 45px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #707579; cursor: pointer; }
+.demo .attach-button svg { display: block; margin: 0 auto; }
+.demo .chat-panel { background: #e6edf7; }
+.demo.dark .chat-panel { background: #0e1621; }
+.demo:not(.dark) .chat-panel .message.mine { background: #dcf6c6; }
+.demo.dark .chat-panel .message { background: #213448; }
+.demo.dark .chat-panel .message.mine { background: #2f6194; }
+.demo .att-voice { position: relative; display: block; width: 250px; max-width: 100%; margin: 0; padding: 2px 0 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.demo .att-voice-btn { position: absolute; top: 2px; left: 0; width: 44px; height: 44px; border-radius: 22px; background: #3390ec; }
+.demo .att-voice-main { display: block; margin-left: 56px; min-height: 44px; }
+.demo .att-voice-wave { display: block; height: 24px; margin-top: 2px; white-space: nowrap; overflow: hidden; cursor: pointer; }
+.demo .att-voice-wave i { display: inline-block; width: 3px; margin-right: 2px; border-radius: 2px; background: rgba(128, 128, 128, .45); vertical-align: middle; }
+.demo .att-voice-wave i.on { background: #3390ec; }
+.demo .att-voice-meta { display: block; margin-top: 2px; font-size: 13px; line-height: 16px; opacity: .65; }
+.demo .att-voice-dot { display: none; width: 7px; height: 7px; margin-left: 6px; border-radius: 4px; background: #3390ec; }
+.demo .att-voice.fresh .att-voice-dot { display: inline-block; }
+.demo .att-file { position: relative; display: block; min-width: 200px; max-width: 320px; margin: 0 0 2px; padding: 4px 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.demo .att-file-icon { position: relative; display: inline-block; width: 44px; height: 44px; margin-right: 10px; border-radius: 22px; background: #3390ec; color: #fff; vertical-align: middle; overflow: hidden; }
+.demo .afi-ext { position: absolute; left: 0; top: 0; width: 100%; height: 44px; font-size: 12px; font-weight: bold; line-height: 44px; text-align: center; }
+.demo .afi-ring { display: none; position: absolute; left: 0; top: 0; width: 44px; height: 44px; -webkit-transform: rotate(-90deg); transform: rotate(-90deg); }
+.demo .afi-track { fill: none; stroke: rgba(255, 255, 255, .25); stroke-width: 3; }
+.demo .afi-prog { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; }
+.demo .afi-glyph { display: none; position: absolute; left: 0; top: 0; width: 44px; height: 44px; }
+.demo .afi-down:before { content: ""; position: absolute; left: 20px; top: 12px; width: 4px; height: 14px; background: #fff; }
+.demo .afi-down:after { content: ""; position: absolute; left: 14px; top: 22px; border-style: solid; border-width: 8px 8px 0 8px; border-color: #fff transparent transparent transparent; }
+.demo .afi-pause:before, .demo .afi-pause:after { content: ""; position: absolute; top: 14px; width: 4px; height: 16px; background: #fff; }
+.demo .afi-pause:before { left: 15px; }
+.demo .afi-pause:after { left: 25px; }
+.demo .att-file.is-idle .afi-ext { display: none; }
+.demo .att-file.is-idle .afi-down { display: block; }
+.demo .att-file.is-loading .afi-ring, .demo .att-file.is-paused .afi-ring { display: block; }
+.demo .att-file.is-loading .afi-ring { -webkit-animation: afiSpin 1.2s linear infinite; animation: afiSpin 1.2s linear infinite; }
+.demo .att-file.is-paused .afi-ext { display: none; }
+.demo .att-file.is-paused .afi-pause { display: block; }
+.demo .att-file-text { display: inline-block; max-width: 230px; vertical-align: middle; }
+.demo .att-file-name { display: block; overflow: hidden; font-size: 15px; line-height: 20px; text-overflow: ellipsis; white-space: nowrap; }
+.demo .att-file-size { display: block; font-size: 13px; line-height: 18px; opacity: .65; }
+.demo .voice-button { display: none; }
+.demo.dark .voice-button { color: #5ea9f0; }
+.demo .att-voice-btn:after { content: ""; position: absolute; top: 0; left: 0; width: 44px; height: 44px; border: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8.5 5.5v13l10.5-6.5z'/%3E%3C/svg%3E") no-repeat center center; background-size: 26px 26px; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+/* как в мобильном виде мессенджера */
+.demo .back-button { display: block; }
+.demo .chat-header { padding: 0 6px 0 4px; }
+.demo .message-area { padding: 8px; overflow: hidden; }
+.demo .message { max-width: 86%; -webkit-box-shadow: 0 1px 4px rgba(16, 35, 47, .3); box-shadow: 0 1px 4px rgba(16, 35, 47, .3); }
+.demo.dark .message { -webkit-box-shadow: 0 1px 4px rgba(0, 0, 0, .45), inset 0 0 0 1px rgba(255, 255, 255, .13); box-shadow: 0 1px 4px rgba(0, 0, 0, .45), inset 0 0 0 1px rgba(255, 255, 255, .13); }
+.demo .composer { padding-left: 8px; }
+.demo.dark .receipt.read { color: #6ab3f3; }
+.demo.dark .composer textarea::-webkit-input-placeholder { color: #6c7883; opacity: 1; }
+.demo.dark .composer textarea::placeholder { color: #6c7883; opacity: 1; }
+.demo .composer textarea::-webkit-input-placeholder { color: #8d969c; opacity: 1; }
+.demo .composer textarea::placeholder { color: #8d969c; opacity: 1; }
+.demo .composer textarea { resize: none; }
+@-webkit-keyframes afiSpin { to { -webkit-transform: rotate(270deg); transform: rotate(270deg); } }
+.demo .send-button .send-micro { display: none; }

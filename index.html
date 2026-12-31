@@ -22,7 +22,8 @@
       } catch (e) {}
     }());
   </script>
-  <link rel="stylesheet" href="css/style.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/demo.css?v=2">
 </head>
 <body>
 
@@ -71,26 +72,22 @@
 
       <div class="hero-visual" aria-hidden="true">
         <div class="phone">
-          <div class="phone-bar">
-            <span class="ph-back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
-            <span class="ph-av">А</span>
-            <span class="ph-who"><b>Алиса</b><i>в сети</i></span>
+          <div class="demo" id="demo"><div class="chat-panel"><header class="chat-header">
+          <button tabindex="-1" class="icon-button back-button" type="button" aria-label="Назад"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></button>
+          <div class="avatar-wrap"><div class="avatar">А</div><span class="presence-dot hidden"></span></div>
+          <div class="chat-heading">
+            <div class="chat-title">Алиса</div>
+            <div class="chat-subtitle">личные сообщения</div>
           </div>
-          <div class="phone-chat">
-            <div class="bub in">Привет! Попробовала новый AXML 🎉<span class="tm">21:04</span></div>
-            <div class="bub out">Круто! Скинь, что получилось<span class="tm">21:05 <u>✓✓</u></span></div>
-            <div class="bub in voice">
-              <span class="v-play"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-              <span class="v-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-              <span class="v-time">0:12</span>
-            </div>
-            <div class="bub in file">
-              <span class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span>
-              <span class="f-txt"><b>план-на-неделю.pdf</b><i>284 КБ</i></span>
-            </div>
-            <div class="bub out">Получила, спасибо!<span class="tm">21:06 <u>✓✓</u></span></div>
-          </div>
-          <div class="phone-input"><span class="pi-field">Сообщение</span><span class="pi-send"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5v-6.2l9.5-2.3L3 9.7V3.5l19 8.5z"/></svg></span></div>
+          <button tabindex="-1" class="icon-button" type="button" aria-label="Информация"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3.5a2 2 0 100 4 2 2 0 000-4zm0 6.5a2 2 0 100 4 2 2 0 000-4zm0 6.5a2 2 0 100 4 2 2 0 000-4z"></path></svg></button>
+        </header><div class="message-area"><div class="messages"><div class="day-separator"><span>31 декабря</span></div><div class="message"><div>Привет! Попробовала новый AXML 🎉</div><div class="message-time">21:04</div></div><div class="message mine"><div>Круто! Скинь, что получилось</div><div class="message-time">21:05<span><span class="receipt read" aria-label="Прочитано"><svg width="18" height="11" viewBox="0 0 18 11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6l3 3 7-7.5M8 8.5l.5.5 7-7.5"></path></svg></span></span></div></div><div class="message"><div class="att-voice fresh" aria-label="Голосовое сообщение"><span class="att-voice-btn"></span><span class="att-voice-main"><span class="att-voice-wave"><i style="height:64%"></i><i style="height:28%"></i><i style="height:27%"></i><i style="height:62%"></i><i style="height:62%"></i><i style="height:83%"></i><i style="height:64%"></i><i style="height:50%"></i><i style="height:70%"></i><i style="height:69%"></i><i style="height:94%"></i><i style="height:27%"></i><i style="height:52%"></i><i style="height:61%"></i><i style="height:56%"></i><i style="height:44%"></i><i style="height:34%"></i><i style="height:49%"></i><i style="height:24%"></i><i style="height:57%"></i><i style="height:61%"></i><i style="height:30%"></i><i style="height:93%"></i><i style="height:60%"></i><i style="height:46%"></i><i style="height:57%"></i><i style="height:54%"></i><i style="height:37%"></i><i style="height:76%"></i><i style="height:61%"></i><i style="height:50%"></i><i style="height:50%"></i><i style="height:89%"></i><i style="height:66%"></i></span><span class="att-voice-meta"><span class="att-voice-time">0:12</span>, 21 КБ<i class="att-voice-dot"></i></span></span></div><div class="message-time">21:05</div></div><div class="message"><div class="att-file is-paused" aria-label="Файл план-на-неделю.pdf"><span class="att-file-icon"><span class="afi-ext">PDF</span><svg class="afi-ring" viewBox="0 0 44 44" aria-hidden="true"><circle class="afi-track" cx="22" cy="22" r="20"></circle><circle class="afi-prog" cx="22" cy="22" r="20" stroke-dasharray="125.66" stroke-dashoffset="118.12039999999999"></circle></svg><span class="afi-glyph afi-down"></span><span class="afi-glyph afi-pause"></span></span><span class="att-file-text"><span class="att-file-name">план-на-неделю.pdf</span><span class="att-file-size">0 / 284 КБ</span></span></div><div class="message-time">21:05</div></div><div class="message mine"><div>Получила, спасибо!</div><div class="message-time">21:06<span><span class="receipt read" aria-label="Прочитано"><svg width="18" height="11" viewBox="0 0 18 11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6l3 3 7-7.5M8 8.5l.5.5 7-7.5"></path></svg></span></span></div></div></div></div><form class="composer">
+          <div class="composer-field">
+            <button tabindex="-1" class="attach-button" type="button" aria-label="Прикрепить"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5l-8.6 8.6a5.5 5.5 0 01-7.8-7.8l9-9a3.7 3.7 0 015.2 5.2l-9 9a1.8 1.8 0 01-2.6-2.6l8.3-8.3"></path></svg></button>
+            <textarea readonly tabindex="-1" rows="1" maxlength="100000" placeholder="Сообщение" autocomplete="off"></textarea>
+          <button tabindex="-1" class="icon-button emoji-button" type="button" aria-label="Смайлы и стикеры"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"></circle><path d="M8 14.2c1 1.4 2.4 2.1 4 2.1s3-.7 4-2.1"></path><circle cx="9" cy="9.7" r=".6" fill="currentColor"></circle><circle cx="15" cy="9.7" r=".6" fill="currentColor"></circle></svg></button></div>
+          <button tabindex="-1" class="send-button" type="submit" aria-label="Отправить"><svg class="send-arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 20.5L21.5 12 3 3.5 3 10l11 2-11 2z"></path></svg><svg class="send-micro" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21"></path></svg></button>
+          <button tabindex="-1" class="voice-button" type="button" aria-label="Записать голосовое сообщение"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="12" rx="3"></rect><path d="M5 11.5a7 7 0 0 0 14 0M12 18.5V21.5"></path></svg></button>
+        </form></div></div>
         </div>
         <img class="hero-logo" src="img/logo-round.png" width="96" height="96" alt="">
       </div>
@@ -267,6 +264,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=1"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>
