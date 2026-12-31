@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AXML — мессенджер для компьютера, телефона и браузера</title>
+  <meta name="description" content="AXML — мессенджер без VPN: личные чаты и группы, голосовые сообщения, файлы и стикеры. Приложения для Windows, macOS, Linux и Android, а также веб-версия.">
+  <meta name="theme-color" content="#3390ec">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AXML — мессенджер">
+  <meta property="og:description" content="Работает без VPN. Личные чаты и группы, голосовые сообщения, файлы и стикеры. Windows, macOS, Linux, Android и веб-версия.">
+  <meta property="og:image" content="img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <script>
+    /* тема выбирается до отрисовки, чтобы страница не мигала */
+    (function () {
+      try {
+        var t = window.localStorage.getItem("axml-site-theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    }());
+  </script>
+  <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="AXML">
+      <img class="brand-logo" src="img/logo-round.png" width="40" height="40" alt="">
+      <span class="brand-name">AXML</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#features">Возможности</a>
+      <a href="#download">Скачать</a>
+      <a href="#web">Веб-версия</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Сменить тему оформления" title="Сменить тему оформления">
+      <svg class="ico-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ico-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== приветствие ===== -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="eyebrow">Мессенджер AXML</p>
+        <h1>Общайтесь где удобно: на компьютере, телефоне и в браузере</h1>
+        <p class="lead">Личные чаты и группы, голосовые сообщения, фото и файлы, стикеры и уведомления. Один аккаунт на всех устройствах: переписка всегда под рукой.</p>
+
+        <p class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8.2-8 9-4.8-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Работает без VPN</span></p>
+
+        <div class="cta" id="cta">
+          <a class="btn btn-primary btn-big" id="ctaMain" href="#download">
+            <span class="btn-ico" id="ctaIco" aria-hidden="true"></span>
+            <span class="btn-txt"><span id="ctaMainText">Скачать AXML</span><small id="ctaMainSub">Выберите свою систему</small></span>
+          </a>
+          <a class="btn btn-ghost btn-big" id="ctaWeb" href="https://xm.avorerxml.ru/" target="_blank" rel="noopener">
+            <span class="btn-txt"><span>Открыть веб-версию</span><small>Без установки, прямо в браузере</small></span>
+          </a>
+        </div>
+        <p class="detected" id="detected" hidden></p>
+        <p class="more-links"><a href="#download">Все платформы</a><span class="dot-sep" aria-hidden="true">·</span><a href="#web">Установить веб-версию как приложение</a></p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-bar">
+            <span class="ph-back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+            <span class="ph-av">А</span>
+            <span class="ph-who"><b>Алиса</b><i>в сети</i></span>
+          </div>
+          <div class="phone-chat">
+            <div class="bub in">Привет! Попробовала новый AXML 🎉<span class="tm">21:04</span></div>
+            <div class="bub out">Круто! Скинь, что получилось<span class="tm">21:05 <u>✓✓</u></span></div>
+            <div class="bub in voice">
+              <span class="v-play"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="v-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="v-time">0:12</span>
+            </div>
+            <div class="bub in file">
+              <span class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span>
+              <span class="f-txt"><b>план-на-неделю.pdf</b><i>284 КБ</i></span>
+            </div>
+            <div class="bub out">Получила, спасибо!<span class="tm">21:06 <u>✓✓</u></span></div>
+          </div>
+          <div class="phone-input"><span class="pi-field">Сообщение</span><span class="pi-send"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5v-6.2l9.5-2.3L3 9.7V3.5l19 8.5z"/></svg></span></div>
+        </div>
+        <img class="hero-logo" src="img/logo-round.png" width="96" height="96" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== возможности ===== -->
+  <section class="sec" id="features">
+    <div class="wrap">
+      <h2>Всё, что нужно для переписки</h2>
+      <p class="sec-lead">Привычный и быстрый мессенджер: открыл, написал, отправил.</p>
+      <ul class="feat">
+        <li class="feat-it">
+          <span class="feat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12z"/></svg></span>
+          <h3>Чаты и группы</h3>
+          <p>Личные переписки и группы с ролями: владелец, администратор и модератор. Видно, когда сообщение прочитано, и кто печатает.</p>
+        </li>
+        <li class="feat-it">
+          <span class="feat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8.5 21.5h7"/></svg></span>
+          <h3>Голосовые сообщения</h3>
+          <p>Удерживайте кнопку и говорите. Несколько голосовых подряд проигрываются по очереди, а на панели можно переключать записи.</p>
+        </li>
+        <li class="feat-it">
+          <span class="feat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.5l-8.6 8.6a5.5 5.5 0 0 1-7.8-7.8l8.6-8.6a3.7 3.7 0 0 1 5.2 5.2l-8.6 8.6a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg></span>
+          <h3>Фото, видео и файлы</h3>
+          <p>Отправляйте изображения, видео, документы и архивы. Просмотр медиа прямо в чате, без лишних шагов.</p>
+        </li>
+        <li class="feat-it">
+          <span class="feat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.2 4.2 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></svg></span>
+          <h3>Стикеры и эмодзи</h3>
+          <p>Анимированные стикеры и эмодзи, чтобы переписка получалась живой и тёплой.</p>
+        </li>
+        <li class="feat-it">
+          <span class="feat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>
+          <h3>Уведомления</h3>
+          <p>Новые сообщения приходят на компьютер и телефон. Звуки и показ имени отправителя настраиваются для всех чатов или для каждого отдельно.</p>
+        </li>
+        <li class="feat-it">
+          <span class="feat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <h3>На всех устройствах</h3>
+          <p>Windows, macOS, Linux, Android и браузер. Войдите в тот же аккаунт на любом устройстве, и все чаты на месте.</p>
+        </li>
+      </ul>
+
+      <div class="novpn">
+        <span class="novpn-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8.2-8 9-4.8-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+        <div class="novpn-txt"><h3>Работает без VPN</h3><p>Мессенджер доступен напрямую: ничего дополнительно включать и настраивать не нужно, просто откройте приложение или веб-версию.</p></div>
+      </div>
+
+      <div class="themes" aria-label="Темы оформления">
+        <p class="themes-title">Семь тем оформления на любой вкус</p>
+        <ul class="sw">
+          <li><span class="sw-dot" style="background:#fff;border-color:#dadce0"><i style="background:#3390ec"></i></span>Белый снег</li>
+          <li><span class="sw-dot" style="background:#17212b"><i style="background:#5ea9f0"></i></span>Ночная синь</li>
+          <li><span class="sw-dot" style="background:#0b0f0c"><i style="background:#4cf08a"></i></span>Зелёная матрица</li>
+          <li><span class="sw-dot" style="background:#130d04"><i style="background:#ffb000"></i></span>Янтарный закат</li>
+          <li><span class="sw-dot" style="background:#101113"><i style="background:#fff"></i></span>Серебряный иней</li>
+          <li><span class="sw-dot" style="background:#12041f"><i style="background:#ff5fae"></i></span>Фиолетовый неон</li>
+          <li><span class="sw-dot" style="background:#0a1a2f"><i style="background:#ff4d62"></i></span>Новый 2К27</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== скачать ===== -->
+  <section class="sec sec-alt" id="download">
+    <div class="wrap">
+      <h2>Скачать AXML</h2>
+      <p class="sec-lead">Свежие версии подтягиваются автоматически, всегда скачивается последняя. <span id="relNote" class="rel-note"></span></p>
+
+      <ul class="dl">
+        <li class="dl-card" data-os="windows">
+          <div class="dl-inner">
+          <span class="dl-badge">Для вашей системы</span>
+          <span class="dl-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <h3>Windows</h3>
+          <p class="dl-req">Установщик для 64-битных систем</p>
+          <p class="dl-meta" data-meta="win">&nbsp;</p>
+          <a class="btn btn-primary" data-dl="win" href="https://github.com/Avorer/AXMLDesktop/releases/latest/download/AXML-Desktop-Windows-x64-Setup.exe">Скачать для Windows</a>
+          <details class="dl-help"><summary>Как установить</summary><p>Запустите скачанный файл и следуйте подсказкам установщика. Если Windows спросит подтверждение, выберите «Подробнее» → «Выполнить в любом случае».</p></details>
+          </div>
+        </li>
+
+        <li class="dl-card" data-os="mac">
+          <div class="dl-inner">
+          <span class="dl-badge">Для вашей системы</span>
+          <span class="dl-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2.5 19.5h19l-1.6-4H4.1z"/></svg></span>
+          <h3>macOS</h3>
+          <p class="dl-req">Универсальная сборка: Intel и Apple Silicon</p>
+          <p class="dl-meta" data-meta="mac">&nbsp;</p>
+          <a class="btn btn-primary" data-dl="mac" href="https://github.com/Avorer/AXMLDesktop/releases/latest/download/AXML-Desktop-macOS-Universal.dmg">Скачать для macOS</a>
+          <details class="dl-help"><summary>Как установить</summary><p>Откройте скачанный образ .dmg и перетащите AXML в папку «Программы». Если система не даёт открыть приложение, нажмите на него правой кнопкой мыши и выберите «Открыть».</p></details>
+          </div>
+        </li>
+
+        <li class="dl-card" data-os="linux">
+          <div class="dl-inner">
+          <span class="dl-badge">Для вашей системы</span>
+          <span class="dl-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12.5 15H17"/></svg></span>
+          <h3>Linux</h3>
+          <p class="dl-req">64-битные системы: AppImage или пакет .deb</p>
+          <p class="dl-meta" data-meta="appimage">&nbsp;</p>
+          <a class="btn btn-primary" data-dl="appimage" href="https://github.com/Avorer/AXMLDesktop/releases/latest/download/AXML-Desktop-Linux-x64.AppImage">Скачать AppImage</a>
+          <a class="btn btn-ghost" data-dl="deb" href="https://github.com/Avorer/AXMLDesktop/releases/latest/download/AXML-Desktop-Linux-x64.deb">Скачать .deb для Debian и Ubuntu</a>
+          <details class="dl-help"><summary>Как установить</summary><p>AppImage: сделайте файл исполняемым (<code>chmod +x</code>) и запустите. Пакет .deb: <code>sudo apt install ./AXML-Desktop-Linux-x64.deb</code>.</p></details>
+          </div>
+        </li>
+
+        <li class="dl-card" data-os="android">
+          <div class="dl-inner">
+          <span class="dl-badge">Для вашей системы</span>
+          <span class="dl-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+          <h3>Android</h3>
+          <p class="dl-req">Приложение для телефонов и планшетов</p>
+          <p class="dl-meta" data-meta="apk">&nbsp;</p>
+          <a class="btn btn-primary" data-dl="apk" href="https://github.com/Avorer/AXMLPhone/releases/latest/download/app-release.apk">Скачать APK</a>
+          <details class="dl-help"><summary>Как установить</summary><p>Откройте скачанный файл .apk. Если телефон попросит, разрешите установку из этого источника в настройках. Дальше приложение обновляется само.</p></details>
+          </div>
+        </li>
+
+        <li class="dl-card dl-card-web" data-os="web">
+          <div class="dl-inner">
+          <span class="dl-badge">Для вашей системы</span>
+          <span class="dl-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+          <h3>Веб-версия</h3>
+          <p class="dl-req">Работает в любом современном браузере, iPhone и iPad тоже</p>
+          <p class="dl-meta">Всегда последняя версия</p>
+          <a class="btn btn-primary" href="https://xm.avorerxml.ru/" target="_blank" rel="noopener">Открыть в браузере</a>
+          <a class="btn btn-ghost" href="#web">Установить как приложение</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== веб-версия ===== -->
+  <section class="sec" id="web">
+    <div class="wrap">
+      <h2>Веб-версия как приложение</h2>
+      <p class="sec-lead">Откройте AXML в браузере, и он предложит установить значок на рабочий стол или на экран телефона. Так мессенджер запускается в отдельном окне, без адресной строки.</p>
+      <div class="web-act">
+        <a class="btn btn-primary btn-big" href="https://xm.avorerxml.ru/" target="_blank" rel="noopener"><span class="btn-txt"><span>Открыть AXML</span><small>Предложение установки появится само</small></span></a>
+      </div>
+      <ul class="how">
+        <li class="how-it" data-for="android">
+          <div class="how-card">
+          <h3>Android, Chrome</h3>
+          <ol><li>Откройте AXML в Chrome.</li><li>Нажмите «Установить» в появившейся подсказке или выберите в меню ⋮ пункт «Установить приложение».</li></ol>
+          </div>
+        </li>
+        <li class="how-it" data-for="ios">
+          <div class="how-card">
+          <h3>iPhone и iPad, Safari</h3>
+          <ol><li>Откройте AXML в Safari.</li><li>Нажмите «Поделиться» (квадрат со стрелкой) и выберите «На экран «Домой»».</li></ol>
+          </div>
+        </li>
+        <li class="how-it" data-for="desktop">
+          <div class="how-card">
+          <h3>Компьютер, Chrome и Edge</h3>
+          <ol><li>Откройте AXML в браузере.</li><li>Нажмите значок установки в адресной строке или выберите в меню «Установить AXML».</li></ol>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="foot-brand"><img src="img/logo-round.png" width="28" height="28" alt=""> AXML</span>
+    <span class="foot-note">Мессенджер для всех ваших устройств</span>
+    <a class="foot-up" href="#top">Наверх</a>
+  </div>
+</footer>
+
+<script src="js/main.js?v=1"></script>
+</body>
+</html>
